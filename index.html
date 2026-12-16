@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bethub.be</title>
+<meta name="claude:search" content="Voorbeeldwebsite voor het domein bethub.be in de stijl van een videohub: zwarte achtergrond, zoekbalk, categorierij en een raster van sportvideo-tegels met duur, weergaven en beoordeling. Zwart met turquoise logovak. Demo zonder inzetten; het domein staat te koop.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--pan:#1b1b1b;--pan2:#262626;--line:#2e2e2e;--ink:#f1f1f1;--mut:#9b9b9b;--hub:#18c6b3;--acc:#18c6b3;--acc-ink:#001a17;--sale-bg:#18c6b3;--sale-ink:#001a17;--sale-card:#0b0b0b;--sale-card-ink:#f1f1f1;--foot-bg:#000;--idea-bg:#121212;--idea-card:#1e1e1e;--idea-h:#18c6b3}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}body{margin:0;overflow-x:clip}img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+button,input,select,textarea{font:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fs{background:var(--acc);color:var(--acc-ink);text-align:center;padding:8px 16px;font-weight:600;font-size:15px}.fs a{color:inherit}
+.sale{background:var(--sale-bg);color:var(--sale-ink);padding:clamp(40px,6vw,80px) 0}
+.sale .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.sale h2{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 16px}.sale p{max-width:60ch}
+.sale ul{padding:0;list-style:none;margin:20px 0;display:grid;gap:10px}.sale li{padding-left:22px;position:relative}.sale li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.sale form{display:grid;gap:14px;background:var(--sale-card);color:var(--sale-card-ink);padding:clamp(18px,3vw,28px);border-radius:14px;box-shadow:0 20px 50px #0003}
+.sale form h3{margin:0;font-size:22px}.sale label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.sale input,.sale textarea{font-size:16px;padding:11px 12px;border:1px solid #8886;border-radius:8px;background:#fff;color:#111;min-height:44px;width:100%}
+.sale .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.sale button{min-height:48px;border:0;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:16px;cursor:pointer;padding:0 18px}
+#bout{border-radius:10px;padding:14px;background:#8881;font-size:15px}#bout a{color:inherit;font-weight:700}#bout button{min-height:40px;margin-top:8px}
+.ideas{background:var(--idea-bg,var(--bg));color:var(--idea-ink,var(--ink));padding:clamp(40px,6vw,72px) 0}.ideas h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}.ilead{margin:0 0 24px;max-width:60ch;opacity:.85}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.igrid article{background:var(--idea-card,#8881);border-radius:14px;padding:20px}.igrid h3{margin:0 0 6px;font-size:19px;color:var(--idea-h,inherit)}.igrid p{margin:0;font-size:15.5px}
+.foot{background:var(--foot-bg,#111);color:var(--foot-ink,#ddd);padding:28px 0;font-size:14px}.foot p{margin:6px 0}.foot b{font-size:15px}
+.sale li::before{background:#001a17}.sale form button{background:#18c6b3}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Roboto,system-ui,sans-serif}
+header{background:#000;border-bottom:1px solid #1d1d1d}
+.top{display:flex;align-items:center;gap:16px;min-height:66px;flex-wrap:wrap;max-width:1440px}
+.logo{display:flex;align-items:center;font:900 30px/1 Roboto,sans-serif;color:#fff;text-decoration:none;letter-spacing:-.02em}
+.logo span{background:var(--hub);color:#001a17;border-radius:6px;padding:3px 6px 4px;margin-left:3px}
+.search{flex:1 1 280px;display:flex;max-width:620px}
+.search input{flex:1;font-size:16px;background:#fff;color:#111;border:0;border-radius:4px 0 0 4px;padding:10px 14px;min-height:44px}
+.search button{border:0;background:var(--pan2);color:#fff;border-radius:0 4px 4px 0;width:52px;cursor:pointer}
+.hb{background:var(--hub);color:#001a17;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:4px;margin-left:auto}
+.cats{background:#111;border-bottom:1px solid #1d1d1d}
+.cats .wrap{display:flex;gap:2px;overflow-x:auto;max-width:1440px}
+.cats a{flex:none;color:#ddd;text-decoration:none;font-weight:700;padding:14px 14px;border-bottom:3px solid transparent;text-transform:none}
+.cats a.on,.cats a:hover{color:#fff;border-color:var(--hub)}
+main.wrap{max-width:1440px;padding-top:20px;padding-bottom:40px}
+.hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 14px}
+.hd h1,.hd h2{margin:0;font-size:clamp(22px,3vw,28px);font-weight:900}
+.hd h1 span,.hd h2 span{color:var(--hub)}
+.sort{display:flex;gap:6px;flex-wrap:wrap}.sort button{background:var(--pan);border:1px solid var(--line);color:#ddd;padding:8px 12px;border-radius:4px;font-weight:700;min-height:40px;cursor:pointer}.sort button.on{background:var(--hub);border-color:var(--hub);color:#001a17}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px 14px}
+.v{color:var(--ink);text-decoration:none;display:grid;gap:6px}
+.th{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:16/9;background:#222}
+.th svg{display:block;width:100%;height:100%}
+.th .d{position:absolute;right:6px;bottom:6px;background:#000c;color:#fff;font-size:13px;font-weight:700;padding:2px 6px;border-radius:3px}
+.th .hd2{position:absolute;left:6px;top:6px;background:var(--hub);color:#001a17;font-size:12px;font-weight:900;padding:1px 6px;border-radius:3px}
+.th .lv{background:#e33;color:#fff}
+.v:hover .th{outline:2px solid var(--hub)}
+.v b{font-weight:500;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v small{color:var(--mut);font-size:13px;display:flex;gap:10px;flex-wrap:wrap}.v small i{font-style:normal;color:var(--hub);font-weight:700}
+.hubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:12px;margin:8px 0 34px}
+.hubs a{background:var(--pan);border-radius:6px;padding:16px;color:#fff;text-decoration:none;font-weight:900;font-size:18px;display:grid;gap:2px}
+.hubs a small{color:var(--mut);font-weight:500;font-size:13px}
+.hubs a:hover{background:var(--pan2)}
+.demo{color:var(--mut);font-size:13px;margin:14px 0 0}
+</style></head><body>
+<div class="fs"><b>bethub.be</b> is te koop · <a href="#te-koop">Doe een bod</a></div>
+<header><div class="wrap top">
+<a class="logo" href="#">bet<span>hub</span></a>
+<form class="search" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Zoeken</label><input id="q" placeholder="Zoek wedstrijden, teams, sporten"><button aria-label="Zoeken"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M13 13l5 5" stroke="#fff" stroke-width="2.4"/></svg></button></form>
+<a class="hb" href="#te-koop">Domein kopen</a>
+</div>
+<div class="cats"><div class="wrap" id="cats"></div></div>
+</header>
+<main class="wrap">
+<div class="hd"><h1>Populaire <span>hubs</span></h1></div>
+<div class="hubs"><a href="#">Jupiler-weekend<small>128 wedstrijden</small></a><a href="#">Champions-avond<small>16 wedstrijden</small></a><a href="#">Veldrijden<small>9 koersen</small></a><a href="#">Tennis Masters<small>44 partijen</small></a><a href="#">Darts<small>22 partijen</small></a><a href="#">Basket<small>31 wedstrijden</small></a></div>
+<div class="hd"><h2>Aanbevolen <span>voor jou</span></h2><div class="sort" id="sort"><button class="on">Hot</button><button>Meest bekeken</button><button>Best beoordeeld</button><button>Nieuwste</button></div></div>
+<div class="vg" id="vg"></div>
+<p class="demo">Voorbeeldtegels: titels, weergaven en scores zijn verzonnen. Er worden geen video's of weddenschappen aangeboden.</p>
+</main>
+<section class="ideas" id="ideeen"><div class="wrap"><h2>Wat kun je met bethub.be?</h2><p class="ilead">Een paar ideeën voor de nieuwe eigenaar. De naam is direct bruikbaar en makkelijk te onthouden.</p><div class="igrid"><article><h3>Belgisch wedplatform</h3><p>Een korte, krachtige naam voor een vergunde aanbieder in België.</p></article><article><h3>Sport-video-hub</h3><p>Een site met samenvattingen, highlights en analyses rond sportweddenschappen.</p></article><article><h3>Tips-community</h3><p>Een hub waar tipsters hun voorspellingen delen en volgers verzamelen.</p></article><article><h3>Vergelijkingssite</h3><p>Een affiliate-site die Belgische odds en bonussen naast elkaar zet.</p></article></div></div></section><section class="sale" id="te-koop"><div class="wrap"><div>
+<h2>bethub.be is te koop</h2>
+<p>Deze site laat zien wat je met deze naam kunt bouwen. De eigenaar verkoopt het domein, en deze startsite kan er op verzoek bij.</p>
+<ul><li>Domein: <b>bethub.be</b></li><li>Overdracht via een escrowdienst is mogelijk</li><li>Prijs op aanvraag, serieuze biedingen zijn welkom</li></ul>
+<p>Liever direct mailen? <b class="mailtxt">verkoop@totohub.nl</b></p></div>
+<form id="bidform"><h3>Doe een bod</h3>
+<div class="row2"><label for="bn">Naam<input id="bn" name="bn" required autocomplete="name"></label>
+<label for="bm">E-mail<input id="bm" name="bm" type="email" required autocomplete="email"></label></div>
+<label for="bb">Je bod in euro<input id="bb" name="bb" inputmode="numeric" placeholder="bijv. 5000"></label>
+<label for="bt">Bericht<textarea id="bt" name="bt" rows="3" placeholder="Waar wil je de naam voor gebruiken?"></textarea></label>
+<button type="submit">Bod klaarzetten</button>
+<div id="bout" hidden></div></form></div></section>
+<footer class="foot"><div class="wrap"><p><b>Gokken kan verslavend zijn. Speel met mate.</b></p><p>Demonstratiesite: hier worden geen loten verkocht en geen weddenschappen aangenomen. Alle bedragen, wedstrijden en uitslagen zijn voorbeelden. bethub.be is niet verbonden met een bestaande loterij of kansspelaanbieder.</p><p>© 2026 bethub.be · <a href="#te-koop" style="color:inherit">Dit domein is te koop</a></p></div></footer>
+<script>{
+const C=['Aanbevolen','Live','Voetbal','Tennis','Wielrennen','Veldrijden','Basketbal','Darts','Hockey','Formule 1','Volleybal','Snooker'];
+document.getElementById('cats').innerHTML=C.map((c,i)=>`<a class="${i?'':'on'}" href="#">${c}</a>`).join('');
+const pal={voet:['#0f5a2e','#1c8045','#e9fff0'],ten:['#1d4f9a','#c96b2c','#fff'],wiel:['#3a3f47','#777f8a','#ffd34d'],bas:['#5a2a12','#b5652c','#f3d6b0'],dart:['#151515','#b02121','#e8e2c8'],hock:['#174d69','#2b7aa1','#eaf6ff']};
+const scene=(t,i)=>{const p=pal[t];let g='';
+if(t==='voet')g=`<rect width="320" height="180" fill="${p[0]}"/><g fill="${p[1]}"><rect x="0" width="40" height="180"/><rect x="80" width="40" height="180"/><rect x="160" width="40" height="180"/><rect x="240" width="40" height="180"/></g><g stroke="${p[2]}" stroke-width="3" fill="none" opacity=".8"><line x1="160" y1="0" x2="160" y2="180"/><circle cx="160" cy="90" r="34"/><rect x="-2" y="50" width="44" height="80"/><rect x="278" y="50" width="44" height="80"/></g><circle cx="${120+i*13%80}" cy="${70+i*7%40}" r="9" fill="#fff"/>`;
+if(t==='ten')g=`<rect width="320" height="180" fill="${p[1]}"/><polygon points="40,170 90,20 230,20 280,170" fill="${p[0]}"/><g stroke="#fff" stroke-width="3" fill="none"><polygon points="40,170 90,20 230,20 280,170"/><line x1="65" y1="95" x2="255" y2="95"/><line x1="160" y1="20" x2="160" y2="170"/></g><rect x="56" y="88" width="208" height="10" fill="#0007"/><circle cx="${110+i*17%100}" cy="60" r="7" fill="#dfff4f"/>`;
+if(t==='wiel')g=`<rect width="320" height="180" fill="#8fb7d9"/><polygon points="0,120 80,70 170,110 260,60 320,90 320,180 0,180" fill="#5d8a5a"/><polygon points="120,180 160,100 180,100 230,180" fill="${p[0]}"/><line x1="170" y1="104" x2="176" y2="180" stroke="${p[2]}" stroke-width="3" stroke-dasharray="8 8"/><g transform="translate(150 120)"><circle cx="0" cy="30" r="14" fill="none" stroke="#111" stroke-width="4"/><circle cx="38" cy="30" r="14" fill="none" stroke="#111" stroke-width="4"/><path d="M0 30L16 10 38 30M16 10l12 0" stroke="#111" stroke-width="4" fill="none"/><circle cx="24" cy="-6" r="7" fill="${p[2]}"/></g>`;
+if(t==='bas')g=`<rect width="320" height="180" fill="${p[1]}"/><g fill="${p[0]}" opacity=".35"><rect x="0" y="0" width="320" height="18"/><rect x="0" y="60" width="320" height="18"/><rect x="0" y="120" width="320" height="18"/></g><g stroke="${p[2]}" stroke-width="3" fill="none"><path d="M0 40h60a50 50 0 0 1 0 100H0"/><circle cx="160" cy="90" r="30"/><line x1="160" y1="0" x2="160" y2="180"/></g><circle cx="230" cy="64" r="18" fill="#e3711f"/><path d="M212 64h36M230 46v36" stroke="#3a1a08" stroke-width="2"/>`;
+if(t==='dart')g=`<rect width="320" height="180" fill="${p[0]}"/><circle cx="160" cy="90" r="74" fill="#111"/>${[66,54,40,26,12].map((r,k)=>`<circle cx="160" cy="90" r="${r}" fill="${k%2?p[2]:p[1]}"/>`).join('')}<circle cx="160" cy="90" r="5" fill="#2a8f3a"/><path d="M${200+i%3*8} ${50+i%4*6}l-34 34" stroke="#ddd" stroke-width="4"/><path d="M${200+i%3*8} ${50+i%4*6}l10 -4 -6 10z" fill="#18c6b3"/>`;
+if(t==='hock')g=`<rect width="320" height="180" fill="${p[2]}"/><g stroke="${p[1]}" stroke-width="3"><line x1="0" y1="90" x2="320" y2="90"/><line x1="100" y1="0" x2="100" y2="180"/><line x1="220" y1="0" x2="220" y2="180"/></g><circle cx="160" cy="90" r="26" fill="none" stroke="#c33" stroke-width="3"/><ellipse cx="${140+i*9%60}" cy="110" rx="10" ry="5" fill="#111"/>`;
+return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}<rect width="320" height="180" fill="url(#vg${i})"/><defs><linearGradient id="vg${i}" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient></defs></svg>`};
+const V=[['voet','Brugge tegen Gent: alle doelpunten en de beste odds van de avond','12:48','1,2 mln',94,1],['ten','Masters-finale in vijf sets: momentum per game uitgelegd','8:21','412k',91],['wiel','Ronde van Vlaanderen: favorieten op de Oude Kwaremont','15:02','890k',96],['dart','Negen-darter op het WK: zo bereken je de kans','4:37','2,4 mln',97],['bas','Antwerpen wint na verlenging: alle sleutelmomenten','10:10','185k',88],['voet','Derby van Luik: wat zeggen de odds voor de aftrap?','6:55','640k',90,1],['hock','Red Lions op het EK: de beste aanvallen','9:30','97k',92],['wiel','Veldrijden in de modder: winnaars van het seizoen','11:45','320k',95],['ten','Opkomend talent: drie spelers om te volgen','7:12','150k',89],['dart','Checkouts van 170: de mooiste van het jaar','5:58','760k',93],['voet','Champions-avond: alle wedstrijden in twee minuten','2:04','3,1 mln',95],['bas','Euroleague-avond: drie upsets uitgelegd','8:44','88k',87]];
+document.getElementById('vg').innerHTML=V.map((v,i)=>`<a class="v" href="#te-koop"><div class="th">${scene(v[0],i)}<span class="hd2${v[5]?' lv':''}">${v[5]?'LIVE':'HD'}</span><span class="d">${v[2]}</span></div><b>${v[1]}</b><small><span>${v[3]} weergaven</span><i>${v[4]}%</i></small></a>`).join('');
+document.getElementById('sf').addEventListener('submit',e=>e.preventDefault());
+document.querySelectorAll('.sort button').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('.sort button').forEach(x=>x.classList.toggle('on',x===b))));
+}</script>
+<script>{const MAIL="verkoop@totohub.nl",DOM="bethub.be",f=document.getElementById('bidform'),o=document.getElementById('bout');
+f.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim();
+const body='Naam: '+g('bn')+'\nE-mail: '+g('bm')+'\nBod: € '+g('bb')+'\n\n'+g('bt');
+const url='mailto:'+MAIL+'?subject='+encodeURIComponent('Bod op '+DOM)+'&body='+encodeURIComponent(body);
+o.hidden=false;o.textContent='';const p=document.createElement('p');p.style.margin='0';p.append('Je bod staat klaar, maar is nog niet verstuurd. ');
+const a=document.createElement('a');a.href=url;a.textContent='Open in je mailprogramma';p.append(a,' of stuur het zelf naar '+MAIL+'.');
+const c=document.createElement('button');c.type='button';c.textContent='Kopieer bericht';c.onclick=()=>{navigator.clipboard.writeText(body).then(()=>c.textContent='Gekopieerd',()=>c.textContent='Kopiëren lukte niet')};o.append(p,c)})}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
